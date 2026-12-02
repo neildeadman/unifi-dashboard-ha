@@ -1,0 +1,72 @@
+name: UniFi Network Dashboard
+version: "2026.12.2.1"
+slug: unifi_dashboard
+description: Real-time NOC-style status & monitoring dashboard for UniFi networks
+url: https://github.com/neildeadman/unifi-dashboard-ha
+image: ghcr.io/neildeadman/unifi-dashboard-ha
+arch:
+  - amd64
+init: false
+startup: application
+boot: auto
+ports:
+  3000/tcp: 3004
+ports_description:
+  3000/tcp: Web UI
+webui: http://[HOST]:[PORT:3004]
+options:
+  UNIFI_CONTROLLER_URL: https://192.168.1.1
+  UNIFI_SITE_ID: default
+  UNIFI_API_KEY: ""
+  UNIFI_USERNAME: ""
+  UNIFI_PASSWORD: ""
+  UNIFI_CONTROLLER_TYPE: unifios
+  UNIFI_VERIFY_SSL: false
+  UNIFI_MOCK: false
+  ACCESS_PASSWORD: ""
+  ADMIN_PASSWORD: ""
+  SESSION_SECRET: ""
+  SESSION_TTL_HOURS: 8760
+  COOKIE_SECURE: false
+  HIDE_SENSITIVE_IPS: true
+  POLLING_INTERVAL_MS: 5000
+  HISTORY_MINUTES: 30
+  TZ: UTC
+  WAN_BANDWIDTH_DOWN_MBPS: ""
+  WAN_BANDWIDTH_UP_MBPS: ""
+  TURNSTILE_ENABLED: false
+  NEXT_PUBLIC_TURNSTILE_SITE_KEY: ""
+  TURNSTILE_SECRET_KEY: ""
+  VOUCHER_PRESETS: "1440,1,,,;4320,1,,,;10080,3,,,"
+  VOUCHER_WIFI_SSID: ""
+  VOUCHER_WIFI_PASSWORD: ""
+  VOUCHER_NOTE_REQUIRED: false
+  VOUCHER_MAX_BATCH: 100
+schema:
+  UNIFI_CONTROLLER_URL: str
+  UNIFI_SITE_ID: str
+  UNIFI_API_KEY: password?
+  UNIFI_USERNAME: str?
+  UNIFI_PASSWORD: password?
+  UNIFI_CONTROLLER_TYPE: list(auto|unifios|classic)
+  UNIFI_VERIFY_SSL: bool
+  UNIFI_MOCK: bool
+  ACCESS_PASSWORD: password?
+  ADMIN_PASSWORD: password?
+  SESSION_SECRET: password
+  SESSION_TTL_HOURS: int(1,)
+  COOKIE_SECURE: bool
+  HIDE_SENSITIVE_IPS: bool
+  POLLING_INTERVAL_MS: int(1000,)
+  HISTORY_MINUTES: int(5,)
+  TZ: str
+  WAN_BANDWIDTH_DOWN_MBPS: str?
+  WAN_BANDWIDTH_UP_MBPS: str?
+  TURNSTILE_ENABLED: bool
+  NEXT_PUBLIC_TURNSTILE_SITE_KEY: str?
+  TURNSTILE_SECRET_KEY: password?
+  VOUCHER_PRESETS: str?
+  VOUCHER_WIFI_SSID: str?
+  VOUCHER_WIFI_PASSWORD: password?
+  VOUCHER_NOTE_REQUIRED: bool
+  VOUCHER_MAX_BATCH: int(1,)
