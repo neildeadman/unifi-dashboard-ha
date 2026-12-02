@@ -1,5 +1,5 @@
 name: UniFi Network Dashboard
-version: "2026.12.2.1"
+version: "2026.12.2.2"
 slug: unifi_dashboard
 description: Real-time NOC-style status & monitoring dashboard for UniFi networks
 url: https://github.com/neildeadman/unifi-dashboard-ha
