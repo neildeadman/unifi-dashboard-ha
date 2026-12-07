@@ -1,5 +1,5 @@
 name: UniFi Network Dashboard
-version: "2026.12.2.2"
+version: "2026.12.7.1"
 slug: unifi_dashboard
 description: Real-time NOC-style status & monitoring dashboard for UniFi networks
 url: https://github.com/neildeadman/unifi-dashboard-ha
@@ -9,6 +9,10 @@ arch:
 init: false
 startup: application
 boot: auto
+ingress: true
+ingress_port: 3000
+panel_icon: mdi:network
+panel_title: UniFi Network
 ports:
   3000/tcp: 3004
 ports_description:
