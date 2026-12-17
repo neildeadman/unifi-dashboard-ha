@@ -1,0 +1,29 @@
+# Changelog
+
+## 2026.12.17
+
+Upstream changes from [irqnet/unifi-dashboard](https://github.com/irqnet/unifi-dashboard):
+
+- **Break down the "Other / gateway" row of the WAN usage tile** (`597149d`):
+  - Expandable row explaining ungrouped networks, hidden networks, VPN, and gateway/unattributable traffic
+  - Per-network rates from the gateway's `network_table` byte counters when available (with client-rate fallback)
+  - Admin setting to hide the row and admin diagnostics comparing WAN total vs. groups
+
+## 2026.12.7.1
+
+- Experimental Home Assistant Ingress proxy and `<head>` shim (`X-Ingress-Path` rewriting)
+
+## 2026.12.2.2
+
+- Strip `X-Frame-Options: DENY` in the HA App proxy so Home Assistant Webpage cards can embed the dashboard
+
+## 2026.12.2.1
+
+Initial Home Assistant App release, including upstream features from [irqnet/unifi-dashboard](https://github.com/irqnet/unifi-dashboard):
+
+- **Traffic history, top clients & failover history** (`94801c4`): long-term SQLite history (1-min / 15-min averages), stacked VLAN group history, top clients, WAN3 backup detection, and failover history
+- **Auto-scaling WAN usage gauges** (`dc300a3`): 1-2-5 stepped scale above peak with line-capacity indicator
+- **Per-WAN ISP provider detection** (`28b144f`): `geo_info` lookup with manual override in Admin
+- **Speedtest v2 API & failover mode fixes** (`d067e39`, `a83280c`)
+- **WAN usage breakdown by VLAN group** (`b8d8a56`)
+- **Guest Wi-Fi voucher management, English/German i18n, and AGPL-3.0 license**
