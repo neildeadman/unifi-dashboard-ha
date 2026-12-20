@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026.12.20.22
+
+Upstream changes from [irqnet/unifi-dashboard](https://github.com/irqnet/unifi-dashboard):
+
+- Top services: read the v2 traffic API, fall back to stat/stadpi (`836c0fa`)
+- Add top services per household from UniFi DPI (`f2b5236`)
+- Break down the "Other / gateway" row of the WAN usage tile (`551ab24`)
+- Add traffic history per network, top clients and failover history (`9130faa`)
+- WAN usage by network: gauges with an automatic scale (`63ec9d5`)
+
 ## 2026.12.17
 
 Upstream changes from [irqnet/unifi-dashboard](https://github.com/irqnet/unifi-dashboard):
