@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026.12.29.31
+
+Upstream changes from [irqnet/unifi-dashboard](https://github.com/irqnet/unifi-dashboard):
+
+- Give LG TVs a view that fits on one screen (`51fdf9d`)
+- Make the dashboard faster on LG TVs (`88e6d0f`)
+- Support the Chromium 53 browser of webOS 4 TVs (`d59bd4b`)
+- Add LG TV app (webOS) with its own read-only access (`26d06de`)
+- Show client IPs in top clients and unrecognised-traffic devices (`3c5dc37`)
+
 ## 2026.12.20.22
 
 Upstream changes from [irqnet/unifi-dashboard](https://github.com/irqnet/unifi-dashboard):
