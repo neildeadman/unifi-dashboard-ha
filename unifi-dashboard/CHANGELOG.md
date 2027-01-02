@@ -1,5 +1,14 @@
 # Changelog
 
+## 2027.01.02.36
+
+Upstream changes from [irqnet/unifi-dashboard](https://github.com/irqnet/unifi-dashboard):
+
+- Show a dash for throughput below 1 Mbit/s (`c16fb8c`)
+- Show throughput in Mbit/s only (`ea416a8`)
+- Add an Android TV app that shows the TV view (`9a214cf`)
+- Show numbered WAN connections and active failover in the TV view (`1b7b5bd`)
+
 ## 2026.12.29.31
 
 Upstream changes from [irqnet/unifi-dashboard](https://github.com/irqnet/unifi-dashboard):
